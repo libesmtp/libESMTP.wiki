@@ -1,4 +1,4 @@
-![](https://imgs.xkcd.com/comics/dependency.png)
+[![](https://imgs.xkcd.com/comics/dependency.png)](https://xkcd.com/2347/)
 
 I don't think libESMTP occupies that niche
 but I relate to the guy from Nebraska.
