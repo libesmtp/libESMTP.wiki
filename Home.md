@@ -1,8 +1,3 @@
-[![](https://imgs.xkcd.com/comics/dependency.png)](https://xkcd.com/2347/)
-
-I don't think libESMTP occupies that niche
-but I relate to the guy from Nebraska.
-
 # Call to libESMTP Package Maintainers
 
 libESMTP has always suffered from a lack of stable hosting and issue tracking. Hopefully
