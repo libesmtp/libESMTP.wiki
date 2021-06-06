@@ -2,15 +2,13 @@
 
 The `libesmtp-config` script was removed with the v1.1.0 release for two
 reasons, partly because projects that use one of these scripts are rare
-nowadays, most projects having migrated to pkg-config, and partly because Meson
-has a module to generate a correct `.pc` file for `pkg-config` automatically.
-It was felt that a replacement script would be difficult to get right which
-would cover all the use-cases covered by Meson, for example when generating
-a cross-compiled build.
+nowadays, and partly because Meson has a module to generate a correct `.pc`
+file for `pkg-config` automatically.  It was felt that a replacement script
+which covers all Meson use-cases would be difficult to get right.
 
 Nevertheless there are some projects which may benefit from a script pending
-their own transition to pkg-config.  The simplest approach is simply to wrap
-pkg-config with a shell script as follows.
+transition to pkg-config.  The simplest approach is to wrap `pkg-config` with
+a shell script.
 
 ``` sh
 #! /bin/sh
